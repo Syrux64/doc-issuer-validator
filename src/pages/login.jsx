@@ -27,7 +27,7 @@ export default function LoginPage() {
         username: formData.username,
         password: formData.password
       });
-      alert(`Login attempted for ${userType === 'issuing' ? 'Issuing Authority' : 'Validating Authority'}\nUsername: ${formData.username}`);
+      alert(`Login attempted for ${userType === 'issuing' ? 'Issuing Authority' : 'Citizen'}\nUsername: ${formData.username}`);
       setIsLoading(false);
     }, 1500);
   };
@@ -76,7 +76,7 @@ export default function LoginPage() {
                 }`}
               >
                 <Shield className="h-4 w-4 mr-2" />
-                Validating Authority
+                Citizen
               </button>
             </div>
           </div>
@@ -163,7 +163,7 @@ export default function LoginPage() {
                   Signing in...
                 </div>
               ) : (
-                `Sign in as ${userType === 'issuing' ? 'Issuing Authority' : 'Validating Authority'}`
+                `Sign in as ${userType === 'issuing' ? 'Issuing Authority' : 'Citizen'}`
               )}
             </button>
           </form>
@@ -178,7 +178,7 @@ export default function LoginPage() {
 
         {/* Footer */}
         <div className="text-center text-sm text-gray-500">
-          <p>© 2025 Authority Management System. All rights reserved.</p>
+          <p>© 2025 Document Management System. All rights reserved.</p>
         </div>
       </div>
     </div>
