@@ -17,3 +17,8 @@ If you are developing a production application, we recommend using TypeScript wi
 npm install
 npm i tailwindcss @tailwindcss/vite lucide-react react-router-dom
 ```
+
+## To run
+```bash
+npm run dev
+```
